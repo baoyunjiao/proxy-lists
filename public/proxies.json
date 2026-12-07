@@ -1,51 +1,15 @@
 [
   {
-    "id": "https_34.96.238.40_8080",
-    "ip": "34.96.238.40",
-    "port": 8080,
-    "protocol": "https",
-    "country": "HK",
-    "country_cn": "香港",
-    "success": 1232,
-    "total": 2731,
-    "latency": 198,
-    "last_check": 1796593453
-  },
-  {
-    "id": "https_38.194.246.34_999",
-    "ip": "38.194.246.34",
-    "port": 999,
-    "protocol": "https",
-    "country": "MX",
-    "country_cn": "墨西哥",
-    "success": 1812,
-    "total": 2708,
-    "latency": 2098,
-    "last_check": 1796593453
-  },
-  {
     "id": "https_195.158.8.123_3128",
     "ip": "195.158.8.123",
     "port": 3128,
     "protocol": "https",
     "country": "UZ",
     "country_cn": "乌兹别克斯坦",
-    "success": 2269,
-    "total": 2584,
-    "latency": 2259,
-    "last_check": 1796593453
-  },
-  {
-    "id": "https_102.164.252.150_8080",
-    "ip": "102.164.252.150",
-    "port": 8080,
-    "protocol": "https",
-    "country": "GQ",
-    "country_cn": "赤道几内亚",
-    "success": 488,
-    "total": 2332,
-    "latency": 5337,
-    "last_check": 1796593453
+    "success": 2270,
+    "total": 2585,
+    "latency": 2253,
+    "last_check": 1796613282
   },
   {
     "id": "https_190.12.150.244_999",
@@ -54,22 +18,22 @@
     "protocol": "https",
     "country": "EC",
     "country_cn": "厄瓜多尔",
-    "success": 1924,
-    "total": 2332,
-    "latency": 95,
-    "last_check": 1796593453
+    "success": 1925,
+    "total": 2333,
+    "latency": 138,
+    "last_check": 1796613282
   },
   {
-    "id": "socks5_5.255.117.250_1080",
-    "ip": "5.255.117.250",
+    "id": "socks5_5.255.117.127_1080",
+    "ip": "5.255.117.127",
     "port": 1080,
     "protocol": "socks5",
     "country": "NL",
     "country_cn": "荷兰",
-    "success": 1829,
-    "total": 2307,
-    "latency": 90,
-    "last_check": 1796593453
+    "success": 1720,
+    "total": 2308,
+    "latency": 107,
+    "last_check": 1796613282
   },
   {
     "id": "https_38.211.76.201_999",
@@ -78,33 +42,21 @@
     "protocol": "https",
     "country": "CO",
     "country_cn": "哥伦比亚",
-    "success": 172,
-    "total": 2307,
-    "latency": 3171,
-    "last_check": 1796593453
+    "success": 173,
+    "total": 2308,
+    "latency": 3208,
+    "last_check": 1796613282
   },
   {
-    "id": "https_45.186.6.104_3128",
-    "ip": "45.186.6.104",
-    "port": 3128,
-    "protocol": "https",
-    "country": "EC",
-    "country_cn": "厄瓜多尔",
-    "success": 1763,
-    "total": 2014,
-    "latency": 78,
-    "last_check": 1796593453
-  },
-  {
-    "id": "https_113.176.92.71_3128",
-    "ip": "113.176.92.71",
-    "port": 3128,
-    "protocol": "https",
+    "id": "socks5_113.176.118.150_1080",
+    "ip": "113.176.118.150",
+    "port": 1080,
+    "protocol": "socks5",
     "country": "VN",
     "country_cn": "越南",
-    "success": 542,
-    "total": 2014,
-    "latency": 241,
-    "last_check": 1796593453
+    "success": 635,
+    "total": 2294,
+    "latency": 5329,
+    "last_check": 1796613282
   }
 ]
